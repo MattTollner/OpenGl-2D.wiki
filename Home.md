@@ -3,6 +3,8 @@
 ## Project Type - Academic Year 3
 ## Module Title - Programming for entertainment systems
 
+![](https://image.ibb.co/ebah3n/Artificial_Life_Simulation_24_03_2018_15_04_22.png)
+![](https://image.ibb.co/mur0pS/Artificial_Life_Simulation_24_03_2018_15_06_00.png)
 ### Project Description
 A 2D life simulation that simulates the basic behaviors of predators and prey. You play the role of 'God' that can spawn/remove animals at the press of a button. You can also control the weather making it rain growing grass for prey to eat.
 
